@@ -1,5 +1,7 @@
 # Vinted alert bot, built by Claude (part 1 of 5)
 
+[Version française](README.fr.md)
+
 A Claude Code skill that builds a small Vinted alert bot with you, and runs it on **made-up listings**. Nothing real is contacted in this part, so you can see how it works before going further.
 
 I don't code: I made all of this with Claude Code.
