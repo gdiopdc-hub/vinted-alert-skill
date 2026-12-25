@@ -279,7 +279,7 @@ describe("TestPrinciples", () => {
 
   test("one vinted page every 20 seconds at most", () => {
     const keys = ["SECONDS_PER_PAGE", "NIGHT_SECONDS_PER_PAGE", "REQUESTS_PER_SECOND"];
-    const old = setEnv(Object.fromEntries(keys.map((k) => [k, undefined])));
+    const old = setEnv(Object.fromEntries(keys.map((k) => [k, ""])));      // empty: the defaults, whatever the customer's .env says
     try {
       config.reload();
       assert.deepEqual([config.SECONDS_PER_PAGE, config.NIGHT_SECONDS_PER_PAGE], [20, 60]);

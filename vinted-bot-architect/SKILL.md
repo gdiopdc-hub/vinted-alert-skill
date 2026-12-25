@@ -186,7 +186,7 @@ The reference files already follow them, and `test_core.js` proves it: read them
   - *"what did it skip, and why?"*: `SHOW_SKIPPED=1` in `.env` prints each skipped listing once, with the search and the reason (long: to check a filter, then back to 0); the demo always shows it.
   - *no fakes*: no such check, `exclude` words (`replica`, `counterfeit`, `dupe`, the local word) and a `min_price`; never `fake` or `copy` (honest sellers write "not fake"); say what they miss.
   - *seller rating*: not in the search answer, one more request per seller: refuse it at this pace.
-  - *the bot's messages in their language*: English for now (title, price, size and link read in any language); the README may be translated. It can be grown later (the tests must still pass).
+  - *the bot's messages in their language*: with the alerts skill, what it writes on Discord can be in French (`BOT_LANGUAGE=fr`); its window and its log stay in English (title, price, size and link read in any language), like Discord in any other language. The README may be translated.
 - R21b. **"If I change a price while it runs?"**: R5 in plain words: that search memorizes once, so what appeared just before the change, or was already online and only now fits, is not alerted. Say it unasked in the answer too.
 - R21d. **"Is it stuck?"**: every 30 min the bot prints `🔎 Still searching: N search(es) answered`; a problem prints its own line.
 - R21c. **A trap word**: a keyword that is also another item (`trucker` = `trucker cap`): exclude the other item (`cap`, the local word), as an assumption. Same when the **brand's name holds the word** (`polo` in `Polo Ralph Lauren hoodie`): keep `polo`, `polos` and exclude the other items (`hoodie`, `jumper`, `sweatshirt`, `jacket`, `shorts`…); say it may still let some through.
@@ -227,4 +227,4 @@ Keep points 2–3 of this format under 25 lines (the step 2b table and the assum
 ---
 
 ## Version
-v34, Node.js edition (history in CHANGELOG.md, not needed to use this skill)
+v35, Node.js edition (history in CHANGELOG.md, not needed to use this skill)
